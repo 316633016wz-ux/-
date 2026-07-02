@@ -1,0 +1,17 @@
+{
+  "name": "雅思工作台",
+  "short_name": "雅思",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#176b63",
+  "description": "面向工科研究生的雅思备考计划、训练记录与多端同步工作台。",
+  "icons": [
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
